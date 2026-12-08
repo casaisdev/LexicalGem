@@ -15,7 +15,7 @@ A **professional and educational** Telegram bot that sends unusual, elegant, or 
 - **Robust error handling** - Graceful error recovery and comprehensive validation
 - **Progress tracking** - See your discovery progress with each word
 - **Responses formatted with Markdown** for clear readability
-- **Collection of 20+ unique words** (easily expandable)
+- **Collection of 370+ unique words** (easily expandable)
 - **Built on [grammY](https://grammy.dev)**, a maintained Telegram bot framework
 - **Beautiful emoji-enhanced responses** for a delightful user experience
 - **Graceful shutdown handling** and automatic reconnection
