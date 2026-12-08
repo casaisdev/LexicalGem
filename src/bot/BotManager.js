@@ -1,4 +1,4 @@
-const TelegramBot = require('./TelegramClient');
+const { Bot, GrammyError, HttpError } = require('grammy');
 const Logger = require('../utils/Logger');
 const Validator = require('../utils/Validator');
 const Constants = require('../utils/Constants');
@@ -9,6 +9,7 @@ class BotManager {
     constructor(config) {
         this.config = config;
         this.bot = null;
+        this.pollingPromise = null;
         this.wordService = null;
         this.commandHandler = null;
         this.isInitialized = false;
@@ -110,8 +111,24 @@ class BotManager {
     async initializeBot() {
         Logger.info('Initializing Telegram bot...');
         
-        this.bot = new TelegramBot(this.config.botToken, this.config.botOptions);
-        
+        this.bot = new Bot(this.config.botToken);
+
+        // Count every text message and answer unknown commands before the
+        // command handlers run (grammY stops at the first matching handler).
+        this.bot.on('message', async (ctx, next) => {
+            try {
+                await this.handleMessage(ctx.message);
+            } catch (error) {
+                Logger.error('Error handling message', {
+                    error: error.message,
+                    userId: ctx.message.from?.id,
+                    chatId: ctx.message.chat?.id
+                });
+                this.stats.errors++;
+            }
+            await next();
+        });
+
         // Initialize command handler
         this.commandHandler = new CommandHandler(this.bot, this.wordService);
         
@@ -122,43 +139,19 @@ class BotManager {
      * Setup bot event handlers
      */
     setupEventHandlers() {
-        // Handle unknown messages
-        this.bot.on('message', async (msg) => {
-            try {
-                await this.handleMessage(msg);
-            } catch (error) {
-                Logger.error('Error handling message', { 
-                    error: error.message,
-                    userId: msg.from?.id,
-                    chatId: msg.chat?.id 
+        // Errors thrown while handling an update
+        this.bot.catch((err) => {
+            const error = err.error;
+            if (error instanceof GrammyError) {
+                Logger.error('Telegram API error', {
+                    error: error.description,
+                    code: error.error_code
                 });
-                this.stats.errors++;
+            } else if (error instanceof HttpError) {
+                Logger.error('Network error contacting Telegram', { error: error.message });
+            } else {
+                Logger.error('Bot error', { error: error?.message ?? String(error) });
             }
-        });
-
-        // Handle polling errors
-        this.bot.on('polling_error', (error) => {
-            Logger.error('Polling error', { 
-                error: error.message,
-                code: error.code 
-            });
-            
-            if (error.code === 'ECONNRESET') {
-                Logger.info(Constants.LOGS.CONNECTION_RESET);
-            }
-            
-            this.stats.errors++;
-        });
-
-        // Handle bot errors
-        this.bot.on('error', (error) => {
-            Logger.error('Bot error', { error: error.message });
-            this.stats.errors++;
-        });
-
-        // Handle webhook errors
-        this.bot.on('webhook_error', (error) => {
-            Logger.error('Webhook error', { error: error.message });
             this.stats.errors++;
         });
     }
@@ -168,7 +161,7 @@ class BotManager {
      * @param {Object} msg - Telegram message object
      */
     async handleMessage(msg) {
-        if (!msg.text || this.isShuttingDown) {
+        if (!msg || !msg.text || this.isShuttingDown) {
             return;
         }
 
@@ -200,6 +193,29 @@ class BotManager {
             Logger.info(Constants.LOGS.COMMANDS_AVAILABLE);
             Logger.info(Constants.LOGS.USING_ENV);
 
+            if (this.config.botOptions?.polling !== false) {
+                // Long polling runs until bot.stop(); grammY retries network
+                // errors itself and removes any webhook before polling.
+                this.pollingPromise = this.bot.start({
+                    onStart: (me) => Logger.info(`Polling as @${me.username}`)
+                }).catch((error) => {
+                    // bot.stop() during a retry delay rejects with "Aborted delay":
+                    // that is a normal shutdown, not an error.
+                    if (this.isShuttingDown) {
+                        return;
+                    }
+                    // grammY retries network errors itself; reaching this point
+                    // means a fatal error (e.g. 401 bad token, 409 another
+                    // instance polling). Exit so the container restart policy
+                    // brings the bot back instead of leaving it silent.
+                    Logger.error('Polling stopped with a fatal error', { error: error.message });
+                    this.stats.errors++;
+                    if (!this.isShuttingDown) {
+                        process.exit(1);
+                    }
+                });
+            }
+
             // Log initial stats
             setTimeout(() => {
                 const stats = this.wordService.getStats();
@@ -229,8 +245,8 @@ class BotManager {
         try {
             Logger.info(Constants.LOGS.SHUTDOWN_GRACEFUL);
             
-            if (this.bot) {
-                await this.bot.stopPolling();
+            if (this.bot && this.bot.isRunning()) {
+                await this.bot.stop();
             }
             
             Logger.success('Bot stopped successfully');

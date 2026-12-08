@@ -42,7 +42,8 @@ class CommandHandler {
         // Register with Telegram bot - escape special characters in regex
         const escapedCommand = command.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
         const commandPattern = new RegExp(`^${escapedCommand}(?:@[A-Za-z0-9_]+)?(?:\\s+.+)?$`);
-        this.bot.onText(commandPattern, async (msg) => {
+        this.bot.on('message:text').hears(commandPattern, async (ctx) => {
+            const msg = ctx.message;
             try {
                 await this.executeCommand(command, msg);
             } catch (error) {
@@ -104,7 +105,7 @@ class CommandHandler {
             chatId: chat.id
         });
 
-        await this.bot.sendMessage(chat.id, Constants.MESSAGES.WELCOME, { 
+        await this.bot.api.sendMessage(chat.id, Constants.MESSAGES.WELCOME, { 
             parse_mode: 'Markdown' 
         });
     }
@@ -125,7 +126,7 @@ class CommandHandler {
 
         if (!this.wordService.isReady()) {
             Logger.warn('Word service not ready', { userId: from.id });
-            await this.bot.sendMessage(chat.id, Constants.MESSAGES.NO_WORDS_AVAILABLE, { 
+            await this.bot.api.sendMessage(chat.id, Constants.MESSAGES.NO_WORDS_AVAILABLE, { 
                 parse_mode: 'Markdown' 
             });
             return;
@@ -137,7 +138,7 @@ class CommandHandler {
         
         if (!randomWord) {
             Logger.error('Failed to get random word', { userId: from.id });
-            await this.bot.sendMessage(chat.id, Constants.MESSAGES.NO_WORDS_AVAILABLE, { 
+            await this.bot.api.sendMessage(chat.id, Constants.MESSAGES.NO_WORDS_AVAILABLE, { 
                 parse_mode: 'Markdown' 
             });
             return;
@@ -164,7 +165,7 @@ class CommandHandler {
             progress: `${stats.usedWords}/${stats.totalWords}`
         });
 
-        await this.bot.sendMessage(chat.id, wordMessage, { 
+        await this.bot.api.sendMessage(chat.id, wordMessage, { 
             parse_mode: 'Markdown' 
         });
     }
@@ -209,7 +210,7 @@ ${stats.remainingWords === 0 ? '🔄 All words have been shown! Next /word will 
             }
         });
 
-        await this.bot.sendMessage(chat.id, statsMessage, { 
+        await this.bot.api.sendMessage(chat.id, statsMessage, { 
             parse_mode: 'Markdown' 
         });
     }
@@ -233,7 +234,7 @@ ${stats.remainingWords === 0 ? '🔄 All words have been shown! Next /word will 
             username: from.username
         });
 
-        await this.bot.sendMessage(chat.id, Constants.MESSAGES.HELP, { 
+        await this.bot.api.sendMessage(chat.id, Constants.MESSAGES.HELP, { 
             parse_mode: 'Markdown' 
         });
     }
@@ -253,7 +254,7 @@ ${stats.remainingWords === 0 ? '🔄 All words have been shown! Next /word will 
         this.wordService.recordRequest(from.id);
 
         if (!this.wordService.isReady()) {
-            await this.bot.sendMessage(chat.id, Constants.MESSAGES.NO_WORDS_AVAILABLE, { 
+            await this.bot.api.sendMessage(chat.id, Constants.MESSAGES.NO_WORDS_AVAILABLE, { 
                 parse_mode: 'Markdown' 
             });
             return;
@@ -276,7 +277,7 @@ ${wordOfTheDay.emoji} *${wordOfTheDay.word}* — ${wordOfTheDay.definition}
             word: wordOfTheDay.word
         });
 
-        await this.bot.sendMessage(chat.id, wordMessage, { 
+        await this.bot.api.sendMessage(chat.id, wordMessage, { 
             parse_mode: 'Markdown' 
         });
     }
@@ -298,7 +299,7 @@ ${wordOfTheDay.emoji} *${wordOfTheDay.word}* — ${wordOfTheDay.definition}
         const history = this.userService.getHistory(from.id, 10);
         
         if (history.length === 0) {
-            await this.bot.sendMessage(chat.id, Constants.MESSAGES.NO_HISTORY, { 
+            await this.bot.api.sendMessage(chat.id, Constants.MESSAGES.NO_HISTORY, { 
                 parse_mode: 'Markdown' 
             });
             return;
@@ -318,7 +319,7 @@ ${wordOfTheDay.emoji} *${wordOfTheDay.word}* — ${wordOfTheDay.definition}
             historyLength: history.length
         });
 
-        await this.bot.sendMessage(chat.id, historyMessage, { 
+        await this.bot.api.sendMessage(chat.id, historyMessage, { 
             parse_mode: 'Markdown' 
         });
     }
@@ -340,7 +341,7 @@ ${wordOfTheDay.emoji} *${wordOfTheDay.word}* — ${wordOfTheDay.definition}
         this.wordService.recordRequest(from.id);
 
         if (!this.wordService.isReady()) {
-            await this.bot.sendMessage(chat.id, Constants.MESSAGES.NO_WORDS_AVAILABLE, { 
+            await this.bot.api.sendMessage(chat.id, Constants.MESSAGES.NO_WORDS_AVAILABLE, { 
                 parse_mode: 'Markdown' 
             });
             return;
@@ -363,7 +364,7 @@ ${randomWord.emoji} *${randomWord.word}* — ${randomWord.definition}
             word: randomWord.word
         });
 
-        await this.bot.sendMessage(chat.id, wordMessage, { 
+        await this.bot.api.sendMessage(chat.id, wordMessage, { 
             parse_mode: 'Markdown' 
         });
     }
@@ -398,14 +399,14 @@ To change difficulty, use:
 
 💡 *Note:* Difficulty affects word selection preferences.`;
 
-            await this.bot.sendMessage(chat.id, helpMessage, { 
+            await this.bot.api.sendMessage(chat.id, helpMessage, { 
                 parse_mode: 'Markdown' 
             });
             return;
         }
 
         if (!validDifficulties.has(difficulty)) {
-            await this.bot.sendMessage(chat.id, Constants.MESSAGES.INVALID_DIFFICULTY, { 
+            await this.bot.api.sendMessage(chat.id, Constants.MESSAGES.INVALID_DIFFICULTY, { 
                 parse_mode: 'Markdown' 
             });
             return;
@@ -414,11 +415,11 @@ To change difficulty, use:
         const success = this.userService.setDifficulty(from.id, difficulty);
         
         if (success) {
-            await this.bot.sendMessage(chat.id, Constants.MESSAGES.DIFFICULTY_CHANGED, { 
+            await this.bot.api.sendMessage(chat.id, Constants.MESSAGES.DIFFICULTY_CHANGED, { 
                 parse_mode: 'Markdown' 
             });
         } else {
-            await this.bot.sendMessage(chat.id, Constants.MESSAGES.INVALID_DIFFICULTY, { 
+            await this.bot.api.sendMessage(chat.id, Constants.MESSAGES.INVALID_DIFFICULTY, { 
                 parse_mode: 'Markdown' 
             });
         }
@@ -445,7 +446,7 @@ To change difficulty, use:
 
         // Get a random word to share
         if (!this.wordService.isReady()) {
-            await this.bot.sendMessage(chat.id, Constants.MESSAGES.NO_WORDS_AVAILABLE, { 
+            await this.bot.api.sendMessage(chat.id, Constants.MESSAGES.NO_WORDS_AVAILABLE, { 
                 parse_mode: 'Markdown' 
             });
             return;
@@ -466,7 +467,7 @@ ${shareWord.emoji} *${shareWord.word}* — ${shareWord.definition}
             word: shareWord.word
         });
 
-        await this.bot.sendMessage(chat.id, shareMessage, { 
+        await this.bot.api.sendMessage(chat.id, shareMessage, { 
             parse_mode: 'Markdown' 
         });
     }
@@ -490,7 +491,7 @@ ${shareWord.emoji} *${shareWord.word}* — ${shareWord.definition}
             text: msg.text
         });
 
-        await this.bot.sendMessage(chat.id, Constants.MESSAGES.UNKNOWN_COMMAND, { 
+        await this.bot.api.sendMessage(chat.id, Constants.MESSAGES.UNKNOWN_COMMAND, { 
             parse_mode: 'Markdown' 
         });
     }
@@ -510,7 +511,7 @@ ${shareWord.emoji} *${shareWord.word}* — ${shareWord.definition}
         const errorMessage = '❌ An error occurred while processing your request. Please try again later.';
         
         try {
-            await this.bot.sendMessage(chatId, errorMessage, { 
+            await this.bot.api.sendMessage(chatId, errorMessage, { 
                 parse_mode: 'Markdown' 
             });
         } catch (sendError) {

@@ -17,8 +17,9 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "chalk": "^4.1.2",
     "dotenv": "^16.6.1",
-    "chalk": "^4.1.2"
+    "grammy": "^1.48.0"
   },
   "engines": {
     "node": ">=18"
