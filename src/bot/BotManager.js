@@ -1,4 +1,4 @@
-const TelegramBot = require('node-telegram-bot-api');
+const TelegramBot = require('./TelegramClient');
 const Logger = require('../utils/Logger');
 const Validator = require('../utils/Validator');
 const Constants = require('../utils/Constants');
