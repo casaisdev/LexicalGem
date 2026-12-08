@@ -15,16 +15,16 @@ A **professional and educational** Telegram bot that sends unusual, elegant, or 
 - **Robust error handling** - Graceful error recovery and comprehensive validation
 - **Progress tracking** - See your discovery progress with each word
 - **Responses formatted with Markdown** for clear readability
-- **Collection of 20+ unique words** (easily expandable)
-- **Lightweight Telegram Bot API client** built on native `fetch` (no third-party HTTP library)
+- **Collection of 370+ unique words** (easily expandable)
+- **Built on [grammY](https://grammy.dev)**, a maintained Telegram bot framework
 - **Beautiful emoji-enhanced responses** for a delightful user experience
 - **Graceful shutdown handling** and automatic reconnection
 - **Periodic health monitoring** and statistics logging
 
 ## 🛠️ Technologies Used
 
-- **Node.js** (v18+, for native `fetch`)
-- **Telegram Bot API** via native `fetch` (long polling)
+- **Node.js** (v18+)
+- **[grammY](https://grammy.dev)** for the Telegram Bot API (long polling)
 - **dotenv** for environment management
 - **chalk** for colored logging
 - **Modular architecture** with separation of concerns

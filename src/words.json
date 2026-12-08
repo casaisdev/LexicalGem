@@ -448,5 +448,1415 @@
     "word": "Zeugma",
     "definition": "Zeugma is a rhetorical construction in which one word governs two others in different senses, often creating wit or compression.",
     "emoji": "✒️"
+  },
+  {
+    "word": "Abecedarian",
+    "definition": "Relating to the alphabet, or a person who is just learning it. By extension, anything rudimentary or elementary, such as an abecedarian approach to a complex subject.",
+    "emoji": "🔤"
+  },
+  {
+    "word": "Abnegation",
+    "definition": "The act of renouncing or rejecting something desired, especially one's own interests. It describes deliberate self-denial for a principle or for others.",
+    "emoji": "🙏"
+  },
+  {
+    "word": "Absquatulate",
+    "definition": "To leave abruptly or flee, often without saying goodbye. A playful nineteenth-century American coinage with a mock-Latin sound.",
+    "emoji": "🏃"
+  },
+  {
+    "word": "Acumen",
+    "definition": "The ability to make good judgments and quick decisions, typically in a particular domain, as in business acumen.",
+    "emoji": "🎯"
+  },
+  {
+    "word": "Adumbrate",
+    "definition": "To outline or sketch partially, or to foreshadow something to come. It suggests giving a faint, shadowy indication rather than a full picture.",
+    "emoji": "🌘"
+  },
+  {
+    "word": "Agelast",
+    "definition": "A person who never laughs, or who has no sense of humour.",
+    "emoji": "😐"
+  },
+  {
+    "word": "Akimbo",
+    "definition": "With hands on the hips and elbows turned outward. Also used loosely for limbs flung out in an awkward, angular way.",
+    "emoji": "🧍"
+  },
+  {
+    "word": "Alacrity",
+    "definition": "Brisk and cheerful readiness to do something. It combines eagerness with speed.",
+    "emoji": "⚡"
+  },
+  {
+    "word": "Algid",
+    "definition": "Cold or chilly, especially used in medicine for a stage of fever marked by coldness of the body.",
+    "emoji": "🥶"
+  },
+  {
+    "word": "Ambivalent",
+    "definition": "Having mixed or contradictory feelings about something or someone at the same time.",
+    "emoji": "⚖️"
+  },
+  {
+    "word": "Amok",
+    "definition": "Behaving in a frenzied, uncontrolled or violently disruptive way, usually in the phrase 'run amok'. The word comes from Malay.",
+    "emoji": "🌀"
+  },
+  {
+    "word": "Anachronism",
+    "definition": "Something that belongs to a period other than the one in which it appears, like a wristwatch in a film set in ancient Rome.",
+    "emoji": "⏳"
+  },
+  {
+    "word": "Anathema",
+    "definition": "Something or someone intensely disliked or loathed. Originally a formal ecclesiastical curse.",
+    "emoji": "🚫"
+  },
+  {
+    "word": "Anodyne",
+    "definition": "Not likely to provoke dissent or offence; inoffensive, often to the point of blandness. Originally a painkilling medicine.",
+    "emoji": "💊"
+  },
+  {
+    "word": "Antediluvian",
+    "definition": "Belonging to the time before the biblical Flood; humorously, ridiculously old-fashioned.",
+    "emoji": "🦕"
+  },
+  {
+    "word": "Aphorism",
+    "definition": "A short, pithy statement expressing a general truth, such as 'Brevity is the soul of wit'.",
+    "emoji": "📝"
+  },
+  {
+    "word": "Aplomb",
+    "definition": "Self-confidence and composure, especially in a demanding situation.",
+    "emoji": "😎"
+  },
+  {
+    "word": "Apocryphal",
+    "definition": "Of doubtful authenticity, although widely circulated as true, like many famous quotations.",
+    "emoji": "📜"
+  },
+  {
+    "word": "Apotheosis",
+    "definition": "The highest point in the development of something; a culmination. Also the elevation of someone to divine status.",
+    "emoji": "🏛️"
+  },
+  {
+    "word": "Arcane",
+    "definition": "Understood by few; mysterious or secret, as in arcane rules or arcane knowledge.",
+    "emoji": "🔮"
+  },
+  {
+    "word": "Ardor",
+    "definition": "Enthusiasm or passion of great intensity.",
+    "emoji": "🔥"
+  },
+  {
+    "word": "Argot",
+    "definition": "The jargon or slang of a particular group, sometimes used to keep outsiders from understanding.",
+    "emoji": "🗣️"
+  },
+  {
+    "word": "Assiduous",
+    "definition": "Showing great care, attention and persistent effort.",
+    "emoji": "📚"
+  },
+  {
+    "word": "Atavistic",
+    "definition": "Relating to the reappearance of ancestral traits or ancient, primal instincts after a long absence.",
+    "emoji": "🐺"
+  },
+  {
+    "word": "Augury",
+    "definition": "A sign of what will happen; an omen. In ancient Rome, augurs read the will of the gods from the flight of birds.",
+    "emoji": "🦅"
+  },
+  {
+    "word": "Austere",
+    "definition": "Severe or strict in manner; also plain and without decoration, as in an austere room.",
+    "emoji": "🪨"
+  },
+  {
+    "word": "Avuncular",
+    "definition": "Kind and friendly towards a younger person, in the manner of a favourite uncle.",
+    "emoji": "👴"
+  },
+  {
+    "word": "Badinage",
+    "definition": "Humorous or witty conversation; light, playful banter.",
+    "emoji": "😄"
+  },
+  {
+    "word": "Bailiwick",
+    "definition": "A person's specific area of interest, skill or authority. Originally the district under a bailiff's jurisdiction.",
+    "emoji": "🗺️"
+  },
+  {
+    "word": "Baroque",
+    "definition": "Highly ornate and extravagant in style. It names the European art and music period of roughly 1600 to 1750.",
+    "emoji": "🎻"
+  },
+  {
+    "word": "Bathos",
+    "definition": "An abrupt and unintentionally ludicrous shift in tone from the elevated to the commonplace.",
+    "emoji": "🎢"
+  },
+  {
+    "word": "Beguile",
+    "definition": "To charm or enchant someone, sometimes in a deceptive way.",
+    "emoji": "🪄"
+  },
+  {
+    "word": "Behemoth",
+    "definition": "A huge or monstrous creature; anything enormous and powerful, such as a corporate behemoth.",
+    "emoji": "🐘"
+  },
+  {
+    "word": "Bellicose",
+    "definition": "Demonstrating aggression and a willingness to fight.",
+    "emoji": "⚔️"
+  },
+  {
+    "word": "Benighted",
+    "definition": "In a state of ignorance or intellectual darkness; also literally overtaken by night.",
+    "emoji": "🌑"
+  },
+  {
+    "word": "Bibliophile",
+    "definition": "A person who collects or has a great love of books.",
+    "emoji": "📖"
+  },
+  {
+    "word": "Blandishment",
+    "definition": "A flattering or pleasing statement or action used to persuade someone gently.",
+    "emoji": "🍯"
+  },
+  {
+    "word": "Bombast",
+    "definition": "High-sounding language with little meaning, used to impress. Originally cotton padding used to stuff garments.",
+    "emoji": "📣"
+  },
+  {
+    "word": "Boondoggle",
+    "definition": "Work or activity that is wasteful or pointless but gives the appearance of having value.",
+    "emoji": "🌀"
+  },
+  {
+    "word": "Brouhaha",
+    "definition": "A noisy and overexcited reaction or response to something; a commotion.",
+    "emoji": "📢"
+  },
+  {
+    "word": "Bucolic",
+    "definition": "Relating to the pleasant aspects of the countryside and country life.",
+    "emoji": "🐑"
+  },
+  {
+    "word": "Cacoethes",
+    "definition": "An urge to do something inadvisable; an irresistible itch, as in cacoethes scribendi, the compulsion to write.",
+    "emoji": "✍️"
+  },
+  {
+    "word": "Cadence",
+    "definition": "A rhythmic flow of sounds or words; in music, a sequence of chords that closes a phrase.",
+    "emoji": "🎼"
+  },
+  {
+    "word": "Callow",
+    "definition": "Inexperienced and immature, especially said of the young.",
+    "emoji": "🐣"
+  },
+  {
+    "word": "Candor",
+    "definition": "The quality of being open, honest and frank.",
+    "emoji": "💬"
+  },
+  {
+    "word": "Capricious",
+    "definition": "Given to sudden and unaccountable changes of mood or behaviour.",
+    "emoji": "🎲"
+  },
+  {
+    "word": "Castigate",
+    "definition": "To reprimand someone severely.",
+    "emoji": "☝️"
+  },
+  {
+    "word": "Catharsis",
+    "definition": "The release of strong or repressed emotions, providing relief. Aristotle used it for the effect of tragedy on an audience.",
+    "emoji": "🎭"
+  },
+  {
+    "word": "Caveat",
+    "definition": "A warning or proviso of specific conditions. From the Latin 'let him beware', as in caveat emptor.",
+    "emoji": "⚠️"
+  },
+  {
+    "word": "Chiaroscuro",
+    "definition": "The treatment of light and shade in drawing and painting, especially strong contrasts between them.",
+    "emoji": "🖼️"
+  },
+  {
+    "word": "Chicanery",
+    "definition": "The use of trickery to achieve a political, financial or legal purpose.",
+    "emoji": "🃏"
+  },
+  {
+    "word": "Chimera",
+    "definition": "A thing hoped for but illusory or impossible to achieve. In Greek myth, a fire-breathing monster made of several animals.",
+    "emoji": "🐉"
+  },
+  {
+    "word": "Chthonic",
+    "definition": "Concerning, belonging to or inhabiting the underworld.",
+    "emoji": "🕳️"
+  },
+  {
+    "word": "Circumlocution",
+    "definition": "The use of many words where fewer would do, especially to be vague or evasive.",
+    "emoji": "🔁"
+  },
+  {
+    "word": "Clandestine",
+    "definition": "Kept secret or done secretively, especially because illicit.",
+    "emoji": "🕵️"
+  },
+  {
+    "word": "Cogent",
+    "definition": "Clear, logical and convincing, as in a cogent argument.",
+    "emoji": "🧩"
+  },
+  {
+    "word": "Collywobbles",
+    "definition": "Stomach pain or queasiness; also intense anxiety or nervousness.",
+    "emoji": "😬"
+  },
+  {
+    "word": "Comestible",
+    "definition": "An item of food; anything that can be eaten.",
+    "emoji": "🍞"
+  },
+  {
+    "word": "Compunction",
+    "definition": "A feeling of guilt or moral scruple that prevents or follows wrongdoing.",
+    "emoji": "😔"
+  },
+  {
+    "word": "Concatenation",
+    "definition": "A series of interconnected things or events linked together like a chain.",
+    "emoji": "🔗"
+  },
+  {
+    "word": "Conflagration",
+    "definition": "An extensive fire that destroys a great deal of land or property.",
+    "emoji": "🔥"
+  },
+  {
+    "word": "Conundrum",
+    "definition": "A confusing and difficult problem or question; also a riddle with a pun for its answer.",
+    "emoji": "❓"
+  },
+  {
+    "word": "Copacetic",
+    "definition": "In excellent order; very satisfactory.",
+    "emoji": "👌"
+  },
+  {
+    "word": "Cornucopia",
+    "definition": "An abundant supply of good things. Literally the horn of plenty from classical mythology.",
+    "emoji": "🌽"
+  },
+  {
+    "word": "Coruscate",
+    "definition": "To flash or sparkle; figuratively, to be brilliantly witty.",
+    "emoji": "✨"
+  },
+  {
+    "word": "Cosset",
+    "definition": "To care for and protect in an overindulgent way; to pamper.",
+    "emoji": "🧸"
+  },
+  {
+    "word": "Cozen",
+    "definition": "To trick or deceive someone.",
+    "emoji": "🎩"
+  },
+  {
+    "word": "Crapulent",
+    "definition": "Ill from excessive eating or drinking.",
+    "emoji": "🍷"
+  },
+  {
+    "word": "Cupidity",
+    "definition": "Greed for money or possessions.",
+    "emoji": "💰"
+  },
+  {
+    "word": "Curmudgeon",
+    "definition": "A bad-tempered, cantankerous person, often an old one.",
+    "emoji": "😾"
+  },
+  {
+    "word": "Cynosure",
+    "definition": "A person or thing that is the centre of attention or admiration. Originally the constellation Ursa Minor, used for navigation.",
+    "emoji": "⭐"
+  },
+  {
+    "word": "Debonair",
+    "definition": "Confident, stylish and charming, typically said of a man.",
+    "emoji": "🎩"
+  },
+  {
+    "word": "Decorum",
+    "definition": "Behaviour in keeping with good taste and propriety.",
+    "emoji": "🎀"
+  },
+  {
+    "word": "Deleterious",
+    "definition": "Causing harm or damage.",
+    "emoji": "☠️"
+  },
+  {
+    "word": "Demagogue",
+    "definition": "A political leader who seeks support by appealing to popular desires and prejudices rather than rational argument.",
+    "emoji": "📢"
+  },
+  {
+    "word": "Denouement",
+    "definition": "The final part of a narrative in which the strands of the plot are drawn together and resolved.",
+    "emoji": "📕"
+  },
+  {
+    "word": "Desultory",
+    "definition": "Lacking a plan, purpose or enthusiasm; moving from one thing to another without order.",
+    "emoji": "🍂"
+  },
+  {
+    "word": "Diatribe",
+    "definition": "A forceful and bitter verbal attack against someone or something.",
+    "emoji": "🗯️"
+  },
+  {
+    "word": "Dilettante",
+    "definition": "A person who cultivates an area of interest without real commitment or knowledge; an amateur.",
+    "emoji": "🎨"
+  },
+  {
+    "word": "Discombobulate",
+    "definition": "To disconcert or confuse someone.",
+    "emoji": "😵"
+  },
+  {
+    "word": "Dulcet",
+    "definition": "Sweet and soothing, often said ironically of a voice or sound.",
+    "emoji": "🎶"
+  },
+  {
+    "word": "Ebb",
+    "definition": "The movement of the tide out to sea; by extension, a gradual decline or lessening.",
+    "emoji": "🌊"
+  },
+  {
+    "word": "Eclectic",
+    "definition": "Deriving ideas, style or taste from a broad and diverse range of sources.",
+    "emoji": "🎨"
+  },
+  {
+    "word": "Effervescent",
+    "definition": "Vivacious and enthusiastic; literally, giving off bubbles.",
+    "emoji": "🥂"
+  },
+  {
+    "word": "Egregious",
+    "definition": "Outstandingly bad; shocking. It once meant remarkably good, before the sense turned ironic.",
+    "emoji": "🚨"
+  },
+  {
+    "word": "Elegy",
+    "definition": "A poem of serious reflection, typically a lament for the dead.",
+    "emoji": "🕯️"
+  },
+  {
+    "word": "Eloquence",
+    "definition": "Fluent or persuasive speaking or writing.",
+    "emoji": "🎙️"
+  },
+  {
+    "word": "Elysian",
+    "definition": "Relating to or characteristic of heaven or paradise; blissful. From the Elysian Fields of Greek myth.",
+    "emoji": "🌅"
+  },
+  {
+    "word": "Emollient",
+    "definition": "Having the quality of softening or soothing the skin; figuratively, attempting to avoid confrontation.",
+    "emoji": "🧴"
+  },
+  {
+    "word": "Encomium",
+    "definition": "A speech or piece of writing that praises someone or something highly.",
+    "emoji": "🏅"
+  },
+  {
+    "word": "Enervate",
+    "definition": "To cause someone to feel drained of energy or vitality; to weaken.",
+    "emoji": "🪫"
+  },
+  {
+    "word": "Enigma",
+    "definition": "A person or thing that is mysterious, puzzling or difficult to understand.",
+    "emoji": "🧩"
+  },
+  {
+    "word": "Ephemera",
+    "definition": "Things that exist or are used for only a short time, especially collectible printed items like tickets and posters.",
+    "emoji": "🎟️"
+  },
+  {
+    "word": "Epiphany",
+    "definition": "A moment of sudden and great revelation or realisation.",
+    "emoji": "💡"
+  },
+  {
+    "word": "Epistolary",
+    "definition": "Relating to the writing of letters; an epistolary novel is told through letters.",
+    "emoji": "✉️"
+  },
+  {
+    "word": "Equanimity",
+    "definition": "Mental calmness and composure, especially in a difficult situation.",
+    "emoji": "🧘"
+  },
+  {
+    "word": "Erudite",
+    "definition": "Having or showing great knowledge or learning.",
+    "emoji": "🎓"
+  },
+  {
+    "word": "Esoteric",
+    "definition": "Intended for or likely to be understood by only a small number of people with specialised knowledge.",
+    "emoji": "🗝️"
+  },
+  {
+    "word": "Euphony",
+    "definition": "The quality of being pleasing to the ear, especially through a harmonious combination of words.",
+    "emoji": "🎵"
+  },
+  {
+    "word": "Evanescent",
+    "definition": "Soon passing out of sight, memory or existence; quickly fading.",
+    "emoji": "🫧"
+  },
+  {
+    "word": "Exiguous",
+    "definition": "Very small in size or amount; scanty.",
+    "emoji": "🤏"
+  },
+  {
+    "word": "Fastidious",
+    "definition": "Very attentive to accuracy and detail; also hard to please.",
+    "emoji": "🧐"
+  },
+  {
+    "word": "Fatuous",
+    "definition": "Silly and pointless.",
+    "emoji": "🙃"
+  },
+  {
+    "word": "Feckless",
+    "definition": "Lacking initiative or strength of character; irresponsible.",
+    "emoji": "🫠"
+  },
+  {
+    "word": "Felicity",
+    "definition": "Intense happiness; also the ability to find appropriate expression for one's thoughts.",
+    "emoji": "😊"
+  },
+  {
+    "word": "Fervid",
+    "definition": "Intensely enthusiastic or passionate.",
+    "emoji": "🔥"
+  },
+  {
+    "word": "Fetid",
+    "definition": "Smelling extremely unpleasant.",
+    "emoji": "🦨"
+  },
+  {
+    "word": "Filibuster",
+    "definition": "A prolonged speech that obstructs progress in a legislative assembly.",
+    "emoji": "⏱️"
+  },
+  {
+    "word": "Flabbergasted",
+    "definition": "Greatly surprised or astonished.",
+    "emoji": "😲"
+  },
+  {
+    "word": "Flaneur",
+    "definition": "A person who strolls idly through a city, observing its life. The figure was celebrated in nineteenth-century Paris.",
+    "emoji": "🚶"
+  },
+  {
+    "word": "Fortuitous",
+    "definition": "Happening by accident or chance rather than design; often, by happy chance.",
+    "emoji": "🍀"
+  },
+  {
+    "word": "Frisson",
+    "definition": "A sudden strong feeling of excitement or fear; a thrill.",
+    "emoji": "⚡"
+  },
+  {
+    "word": "Fulsome",
+    "definition": "Complimentary or flattering to an excessive degree.",
+    "emoji": "💐"
+  },
+  {
+    "word": "Gadfly",
+    "definition": "A person who annoys or criticises others in order to provoke them into action. Socrates described himself as one.",
+    "emoji": "🪰"
+  },
+  {
+    "word": "Gallimaufry",
+    "definition": "A confused jumble or medley of things.",
+    "emoji": "🧺"
+  },
+  {
+    "word": "Gambit",
+    "definition": "A device, action or opening remark calculated to gain an advantage. In chess, an opening that sacrifices material.",
+    "emoji": "♟️"
+  },
+  {
+    "word": "Gargantuan",
+    "definition": "Enormous. From Gargantua, the giant in Rabelais's sixteenth-century novels.",
+    "emoji": "🏔️"
+  },
+  {
+    "word": "Gauche",
+    "definition": "Unsophisticated and socially awkward.",
+    "emoji": "🤦"
+  },
+  {
+    "word": "Gestalt",
+    "definition": "An organised whole that is perceived as more than the sum of its parts.",
+    "emoji": "🧠"
+  },
+  {
+    "word": "Gewgaw",
+    "definition": "A showy thing, especially one that is useless or worthless; a trinket.",
+    "emoji": "📿"
+  },
+  {
+    "word": "Glabrous",
+    "definition": "Free from hair or down; smooth, as said of skin or leaves.",
+    "emoji": "🍃"
+  },
+  {
+    "word": "Gloaming",
+    "definition": "Twilight; dusk.",
+    "emoji": "🌆"
+  },
+  {
+    "word": "Gossamer",
+    "definition": "A fine, filmy substance consisting of cobwebs; anything very light, thin and delicate.",
+    "emoji": "🕸️"
+  },
+  {
+    "word": "Grandiloquent",
+    "definition": "Pompous or extravagant in language, style or manner, especially to impress.",
+    "emoji": "🎺"
+  },
+  {
+    "word": "Gregarious",
+    "definition": "Fond of company; sociable.",
+    "emoji": "👯"
+  },
+  {
+    "word": "Guile",
+    "definition": "Sly or cunning intelligence.",
+    "emoji": "🦊"
+  },
+  {
+    "word": "Halitosis",
+    "definition": "Breath that smells unpleasant.",
+    "emoji": "😷"
+  },
+  {
+    "word": "Harbinger",
+    "definition": "A person or thing that announces or signals the approach of another, as robins are harbingers of spring.",
+    "emoji": "🐦"
+  },
+  {
+    "word": "Hegemony",
+    "definition": "Leadership or dominance, especially by one country or social group over others.",
+    "emoji": "👑"
+  },
+  {
+    "word": "Heterodox",
+    "definition": "Not conforming with accepted or orthodox standards or beliefs.",
+    "emoji": "🔀"
+  },
+  {
+    "word": "Hinterland",
+    "definition": "The remote areas of a country away from the coast or major cities.",
+    "emoji": "🏕️"
+  },
+  {
+    "word": "Hubris",
+    "definition": "Excessive pride or self-confidence, which in Greek tragedy leads to downfall.",
+    "emoji": "🦚"
+  },
+  {
+    "word": "Hullabaloo",
+    "definition": "A commotion; a fuss.",
+    "emoji": "📯"
+  },
+  {
+    "word": "Hygge",
+    "definition": "A quality of cosiness and comfortable conviviality that engenders contentment, regarded as characteristic of Danish culture.",
+    "emoji": "🕯️"
+  },
+  {
+    "word": "Iconoclast",
+    "definition": "A person who attacks cherished beliefs or institutions. Originally one who destroyed religious images.",
+    "emoji": "🔨"
+  },
+  {
+    "word": "Idiosyncrasy",
+    "definition": "A mode of behaviour or way of thought peculiar to an individual.",
+    "emoji": "🦄"
+  },
+  {
+    "word": "Idyllic",
+    "definition": "Extremely happy, peaceful or picturesque.",
+    "emoji": "🏡"
+  },
+  {
+    "word": "Ignominious",
+    "definition": "Deserving or causing public disgrace or shame.",
+    "emoji": "😳"
+  },
+  {
+    "word": "Imbroglio",
+    "definition": "An extremely confused, complicated or embarrassing situation.",
+    "emoji": "🕸️"
+  },
+  {
+    "word": "Impecunious",
+    "definition": "Having little or no money.",
+    "emoji": "🪙"
+  },
+  {
+    "word": "Imperturbable",
+    "definition": "Unable to be upset or excited; calm.",
+    "emoji": "🗿"
+  },
+  {
+    "word": "Impetuous",
+    "definition": "Acting or done quickly and without thought or care.",
+    "emoji": "💨"
+  },
+  {
+    "word": "Incandescent",
+    "definition": "Emitting light as a result of being heated; figuratively, full of strong emotion, especially anger.",
+    "emoji": "💡"
+  },
+  {
+    "word": "Incorrigible",
+    "definition": "Not able to be corrected, improved or reformed.",
+    "emoji": "😈"
+  },
+  {
+    "word": "Indefatigable",
+    "definition": "Persisting tirelessly.",
+    "emoji": "🔋"
+  },
+  {
+    "word": "Inexorable",
+    "definition": "Impossible to stop or prevent, as in the inexorable passage of time.",
+    "emoji": "🚂"
+  },
+  {
+    "word": "Ingenue",
+    "definition": "An innocent or unsophisticated young woman, especially as a stock role in plays and films.",
+    "emoji": "🌸"
+  },
+  {
+    "word": "Inimitable",
+    "definition": "So good or unusual as to be impossible to copy; unique.",
+    "emoji": "🏆"
+  },
+  {
+    "word": "Insouciant",
+    "definition": "Showing a casual lack of concern; indifferent.",
+    "emoji": "🤷"
+  },
+  {
+    "word": "Intransigent",
+    "definition": "Unwilling or refusing to change one's views or to agree.",
+    "emoji": "🧱"
+  },
+  {
+    "word": "Inveigle",
+    "definition": "To persuade someone to do something by means of deception or flattery.",
+    "emoji": "🕸️"
+  },
+  {
+    "word": "Irascible",
+    "definition": "Having or showing a tendency to be easily angered.",
+    "emoji": "😠"
+  },
+  {
+    "word": "Jejune",
+    "definition": "Naive, simplistic and superficial; also dry and uninteresting.",
+    "emoji": "🥱"
+  },
+  {
+    "word": "Jocund",
+    "definition": "Cheerful and lighthearted.",
+    "emoji": "😁"
+  },
+  {
+    "word": "Juggernaut",
+    "definition": "A huge, powerful and overwhelming force or institution.",
+    "emoji": "🚚"
+  },
+  {
+    "word": "Juxtapose",
+    "definition": "To place close together for contrasting effect.",
+    "emoji": "↔️"
+  },
+  {
+    "word": "Kakistocracy",
+    "definition": "Government by the least suitable or competent citizens of a state.",
+    "emoji": "🤡"
+  },
+  {
+    "word": "Kerfuffle",
+    "definition": "A commotion or fuss, especially one caused by conflicting views.",
+    "emoji": "💥"
+  },
+  {
+    "word": "Kismet",
+    "definition": "Destiny; fate.",
+    "emoji": "🌠"
+  },
+  {
+    "word": "Labyrinthine",
+    "definition": "Like a labyrinth; irregular and twisting, or intricate and confusing.",
+    "emoji": "🌀"
+  },
+  {
+    "word": "Laconic",
+    "definition": "Using very few words. From Laconia, the region of the famously terse Spartans.",
+    "emoji": "🤐"
+  },
+  {
+    "word": "Lagniappe",
+    "definition": "Something given as a bonus or extra gift, a term from Louisiana and the Gulf Coast.",
+    "emoji": "🎁"
+  },
+  {
+    "word": "Languor",
+    "definition": "The state or feeling of tiredness or inertia, often pleasant.",
+    "emoji": "😌"
+  },
+  {
+    "word": "Largesse",
+    "definition": "Generosity in bestowing money or gifts upon others.",
+    "emoji": "🎁"
+  },
+  {
+    "word": "Lassitude",
+    "definition": "A state of physical or mental weariness; lack of energy.",
+    "emoji": "😪"
+  },
+  {
+    "word": "Legerdemain",
+    "definition": "Skilful use of one's hands when performing conjuring tricks; deception or trickery.",
+    "emoji": "🪄"
+  },
+  {
+    "word": "Leviathan",
+    "definition": "A sea monster in the Bible; anything very large or powerful. Hobbes used it as the title of his treatise on the state.",
+    "emoji": "🐋"
+  },
+  {
+    "word": "Lexicon",
+    "definition": "The vocabulary of a person, language or branch of knowledge; a dictionary.",
+    "emoji": "📚"
+  },
+  {
+    "word": "Lilliputian",
+    "definition": "Trivial or very small. From Lilliput, the land of tiny people in Gulliver's Travels.",
+    "emoji": "🐜"
+  },
+  {
+    "word": "Loquacious",
+    "definition": "Tending to talk a great deal; talkative.",
+    "emoji": "💬"
+  },
+  {
+    "word": "Lucubration",
+    "definition": "Laborious study or meditation, especially at night by lamplight; also its written product.",
+    "emoji": "🕯️"
+  },
+  {
+    "word": "Luminous",
+    "definition": "Full of or shedding light; bright or shining.",
+    "emoji": "💫"
+  },
+  {
+    "word": "Machination",
+    "definition": "A plot or scheme, typically a crafty one.",
+    "emoji": "⚙️"
+  },
+  {
+    "word": "Magnanimous",
+    "definition": "Generous or forgiving, especially towards a rival or someone less powerful.",
+    "emoji": "🤝"
+  },
+  {
+    "word": "Malapropism",
+    "definition": "The mistaken use of a word in place of a similar-sounding one, often with amusing effect. Named after Mrs Malaprop.",
+    "emoji": "🙊"
+  },
+  {
+    "word": "Maudlin",
+    "definition": "Self-pityingly or tearfully sentimental, often through drunkenness.",
+    "emoji": "😢"
+  },
+  {
+    "word": "Maverick",
+    "definition": "An unorthodox or independent-minded person. From Samuel Maverick, a Texas rancher who did not brand his cattle.",
+    "emoji": "🐂"
+  },
+  {
+    "word": "Mellifluent",
+    "definition": "Flowing sweetly or smoothly, like honey.",
+    "emoji": "🍯"
+  },
+  {
+    "word": "Mendacious",
+    "definition": "Not telling the truth; lying.",
+    "emoji": "🤥"
+  },
+  {
+    "word": "Mercurial",
+    "definition": "Subject to sudden or unpredictable changes of mood or mind.",
+    "emoji": "🌡️"
+  },
+  {
+    "word": "Miasma",
+    "definition": "An unpleasant or unhealthy smell or vapour; figuratively, an oppressive atmosphere.",
+    "emoji": "🌫️"
+  },
+  {
+    "word": "Minutiae",
+    "definition": "The small, precise or trivial details of something.",
+    "emoji": "🔍"
+  },
+  {
+    "word": "Misanthrope",
+    "definition": "A person who dislikes humankind and avoids human society.",
+    "emoji": "🚪"
+  },
+  {
+    "word": "Modicum",
+    "definition": "A small quantity of a particular thing, especially something desirable.",
+    "emoji": "🤏"
+  },
+  {
+    "word": "Mondegreen",
+    "definition": "A misheard word or phrase, especially in a song lyric, that gives it a new meaning.",
+    "emoji": "🎧"
+  },
+  {
+    "word": "Moribund",
+    "definition": "At the point of death; in terminal decline.",
+    "emoji": "🥀"
+  },
+  {
+    "word": "Munificent",
+    "definition": "More generous than is usual or necessary.",
+    "emoji": "💝"
+  },
+  {
+    "word": "Myriad",
+    "definition": "A countless or extremely great number.",
+    "emoji": "🌌"
+  },
+  {
+    "word": "Nadir",
+    "definition": "The lowest point in the fortunes of a person or organisation; in astronomy, the point directly below an observer.",
+    "emoji": "⬇️"
+  },
+  {
+    "word": "Nebulous",
+    "definition": "In the form of a cloud or haze; figuratively, vague or ill-defined.",
+    "emoji": "☁️"
+  },
+  {
+    "word": "Nemesis",
+    "definition": "A long-standing rival or archenemy; also an inescapable agent of downfall. From the Greek goddess of retribution.",
+    "emoji": "⚔️"
+  },
+  {
+    "word": "Neologism",
+    "definition": "A newly coined word or expression.",
+    "emoji": "🆕"
+  },
+  {
+    "word": "Nonchalant",
+    "definition": "Feeling or appearing casually calm and relaxed.",
+    "emoji": "😌"
+  },
+  {
+    "word": "Nostrum",
+    "definition": "A medicine of doubtful effectiveness; a favourite scheme for bringing about some reform.",
+    "emoji": "🧪"
+  },
+  {
+    "word": "Obdurate",
+    "definition": "Stubbornly refusing to change one's opinion or course of action.",
+    "emoji": "🪨"
+  },
+  {
+    "word": "Obsequious",
+    "definition": "Obedient or attentive to an excessive degree.",
+    "emoji": "🙇"
+  },
+  {
+    "word": "Officious",
+    "definition": "Assertive of authority in an annoyingly domineering way, especially regarding trivial matters.",
+    "emoji": "📋"
+  },
+  {
+    "word": "Ominous",
+    "definition": "Giving the impression that something bad is going to happen.",
+    "emoji": "⛈️"
+  },
+  {
+    "word": "Opulent",
+    "definition": "Ostentatiously rich and luxurious.",
+    "emoji": "💎"
+  },
+  {
+    "word": "Ostentatious",
+    "definition": "Characterised by vulgar or pretentious display, designed to impress.",
+    "emoji": "🦚"
+  },
+  {
+    "word": "Oxymoron",
+    "definition": "A figure of speech in which apparently contradictory terms appear together, such as 'deafening silence'.",
+    "emoji": "🔀"
+  },
+  {
+    "word": "Palaver",
+    "definition": "Prolonged and idle discussion; fuss and bother.",
+    "emoji": "🗨️"
+  },
+  {
+    "word": "Panacea",
+    "definition": "A solution or remedy for all difficulties or diseases.",
+    "emoji": "💊"
+  },
+  {
+    "word": "Panache",
+    "definition": "Flamboyant confidence of style or manner.",
+    "emoji": "🎩"
+  },
+  {
+    "word": "Paragon",
+    "definition": "A person or thing regarded as a perfect example of a particular quality.",
+    "emoji": "🏅"
+  },
+  {
+    "word": "Pariah",
+    "definition": "An outcast.",
+    "emoji": "🚷"
+  },
+  {
+    "word": "Paucity",
+    "definition": "The presence of something in only small or insufficient quantities.",
+    "emoji": "📉"
+  },
+  {
+    "word": "Pellucid",
+    "definition": "Translucently clear; also easily understood.",
+    "emoji": "💧"
+  },
+  {
+    "word": "Penchant",
+    "definition": "A strong or habitual liking for something or tendency to do something.",
+    "emoji": "❤️"
+  },
+  {
+    "word": "Penumbra",
+    "definition": "The partially shaded outer region of a shadow; figuratively, a peripheral or uncertain area.",
+    "emoji": "🌗"
+  },
+  {
+    "word": "Perfidious",
+    "definition": "Deceitful and untrustworthy.",
+    "emoji": "🐍"
+  },
+  {
+    "word": "Perspicacious",
+    "definition": "Having a ready insight into and understanding of things.",
+    "emoji": "🦉"
+  },
+  {
+    "word": "Phantasmagoria",
+    "definition": "A sequence of real or imaginary images like those seen in a dream.",
+    "emoji": "🎆"
+  },
+  {
+    "word": "Phlegmatic",
+    "definition": "Having an unemotional and stolidly calm disposition.",
+    "emoji": "🐢"
+  },
+  {
+    "word": "Plethora",
+    "definition": "A large or excessive amount of something.",
+    "emoji": "📦"
+  },
+  {
+    "word": "Polymath",
+    "definition": "A person of wide knowledge or learning across many subjects.",
+    "emoji": "🧠"
+  },
+  {
+    "word": "Pragmatic",
+    "definition": "Dealing with things sensibly and realistically, based on practical rather than theoretical considerations.",
+    "emoji": "🛠️"
+  },
+  {
+    "word": "Precocious",
+    "definition": "Having developed certain abilities or tendencies at an earlier age than usual.",
+    "emoji": "👶"
+  },
+  {
+    "word": "Prestidigitation",
+    "definition": "Magic tricks performed as entertainment; sleight of hand.",
+    "emoji": "🎩"
+  },
+  {
+    "word": "Procrastinate",
+    "definition": "To delay or postpone action; to put off doing something.",
+    "emoji": "⏰"
+  },
+  {
+    "word": "Prodigal",
+    "definition": "Spending money or resources freely and recklessly; wastefully extravagant.",
+    "emoji": "💸"
+  },
+  {
+    "word": "Propinquity",
+    "definition": "The state of being close to someone or something; proximity or kinship.",
+    "emoji": "🤝"
+  },
+  {
+    "word": "Psithurism",
+    "definition": "The sound of wind whispering through trees.",
+    "emoji": "🌲"
+  },
+  {
+    "word": "Puerile",
+    "definition": "Childishly silly and immature.",
+    "emoji": "🧃"
+  },
+  {
+    "word": "Quagmire",
+    "definition": "A soft boggy area of land; figuratively, an awkward, complex or hazardous situation.",
+    "emoji": "🪤"
+  },
+  {
+    "word": "Querulous",
+    "definition": "Complaining in a petulant or whining manner.",
+    "emoji": "😤"
+  },
+  {
+    "word": "Quixotic",
+    "definition": "Exceedingly idealistic; unrealistic and impractical. From Don Quixote, who tilted at windmills.",
+    "emoji": "🌬️"
+  },
+  {
+    "word": "Raconteur",
+    "definition": "A person who tells anecdotes in a skilful and amusing way.",
+    "emoji": "🎤"
+  },
+  {
+    "word": "Rapscallion",
+    "definition": "A mischievous person; a rascal.",
+    "emoji": "😜"
+  },
+  {
+    "word": "Recondite",
+    "definition": "Little known; abstruse.",
+    "emoji": "🗄️"
+  },
+  {
+    "word": "Resplendent",
+    "definition": "Attractive and impressive through being richly colourful or sumptuous.",
+    "emoji": "🌈"
+  },
+  {
+    "word": "Reticent",
+    "definition": "Not revealing one's thoughts or feelings readily.",
+    "emoji": "🤫"
+  },
+  {
+    "word": "Rhapsodize",
+    "definition": "To speak or write about something with great enthusiasm and delight.",
+    "emoji": "🎼"
+  },
+  {
+    "word": "Ribald",
+    "definition": "Referring to sexual matters in an amusingly rude or irreverent way.",
+    "emoji": "🍻"
+  },
+  {
+    "word": "Rigmarole",
+    "definition": "A lengthy and complicated procedure; also a long, rambling story.",
+    "emoji": "📑"
+  },
+  {
+    "word": "Rubicon",
+    "definition": "A point of no return. From the river Julius Caesar crossed in 49 BC, starting a civil war.",
+    "emoji": "🌉"
+  },
+  {
+    "word": "Ruminate",
+    "definition": "To think deeply about something; literally, to chew the cud.",
+    "emoji": "🐄"
+  },
+  {
+    "word": "Sagacious",
+    "definition": "Having or showing keen mental discernment and good judgement; wise.",
+    "emoji": "🦉"
+  },
+  {
+    "word": "Salubrious",
+    "definition": "Health-giving; healthy. Also, of a place, pleasant and respectable.",
+    "emoji": "🌿"
+  },
+  {
+    "word": "Sangfroid",
+    "definition": "Composure or coolness, especially in trying circumstances.",
+    "emoji": "🧊"
+  },
+  {
+    "word": "Sardonic",
+    "definition": "Grimly mocking or cynical.",
+    "emoji": "😏"
+  },
+  {
+    "word": "Saudade",
+    "definition": "A deep emotional state of nostalgic or melancholic longing for something or someone absent, central to Portuguese culture.",
+    "emoji": "🌊"
+  },
+  {
+    "word": "Schadenfreude",
+    "definition": "Pleasure derived from another person's misfortune.",
+    "emoji": "😈"
+  },
+  {
+    "word": "Scintilla",
+    "definition": "A tiny trace or spark of a specified quality or feeling, as in not a scintilla of evidence.",
+    "emoji": "✨"
+  },
+  {
+    "word": "Scrumptious",
+    "definition": "Extremely tasty; delicious. Also used for something delightful.",
+    "emoji": "🍰"
+  },
+  {
+    "word": "Sedulous",
+    "definition": "Showing dedication and diligence.",
+    "emoji": "🐝"
+  },
+  {
+    "word": "Serene",
+    "definition": "Calm, peaceful and untroubled.",
+    "emoji": "🏞️"
+  },
+  {
+    "word": "Shibboleth",
+    "definition": "A custom, principle or word that distinguishes a particular group of people, often used as a test of belonging.",
+    "emoji": "🔑"
+  },
+  {
+    "word": "Sinecure",
+    "definition": "A position requiring little or no work but giving the holder status or financial benefit.",
+    "emoji": "🛋️"
+  },
+  {
+    "word": "Solipsism",
+    "definition": "The view that the self is all that can be known to exist; also extreme self-absorption.",
+    "emoji": "🪞"
+  },
+  {
+    "word": "Somnambulist",
+    "definition": "A sleepwalker.",
+    "emoji": "🛌"
+  },
+  {
+    "word": "Soporific",
+    "definition": "Tending to induce drowsiness or sleep.",
+    "emoji": "😴"
+  },
+  {
+    "word": "Spurious",
+    "definition": "Not being what it purports to be; false or fake. Also based on false reasoning.",
+    "emoji": "🎭"
+  },
+  {
+    "word": "Stentorian",
+    "definition": "Of a voice, loud and powerful. From Stentor, a herald in the Iliad.",
+    "emoji": "📢"
+  },
+  {
+    "word": "Stygian",
+    "definition": "Very dark. From the Styx, the river of the underworld in Greek myth.",
+    "emoji": "🌑"
+  },
+  {
+    "word": "Supercilious",
+    "definition": "Behaving or looking as though one thinks one is superior to others.",
+    "emoji": "🤨"
+  },
+  {
+    "word": "Sybarite",
+    "definition": "A person who is self-indulgent in their fondness for sensuous luxury. From Sybaris, an ancient Greek city famed for luxury.",
+    "emoji": "🛁"
+  },
+  {
+    "word": "Tenacious",
+    "definition": "Tending to keep a firm hold of something; persistent and determined.",
+    "emoji": "🦀"
+  },
+  {
+    "word": "Tenebrous",
+    "definition": "Dark; shadowy or obscure.",
+    "emoji": "🌒"
+  },
+  {
+    "word": "Threnody",
+    "definition": "A song, hymn or poem of mourning composed or performed as a memorial to a dead person.",
+    "emoji": "🎻"
+  },
+  {
+    "word": "Truculent",
+    "definition": "Eager or quick to argue or fight; aggressively defiant.",
+    "emoji": "🥊"
+  },
+  {
+    "word": "Tryst",
+    "definition": "A private, romantic rendezvous between lovers.",
+    "emoji": "💌"
+  },
+  {
+    "word": "Umbrage",
+    "definition": "Offence or annoyance, usually in the phrase 'take umbrage'.",
+    "emoji": "😒"
+  },
+  {
+    "word": "Unctuous",
+    "definition": "Excessively flattering or ingratiating; oily in manner.",
+    "emoji": "🫒"
+  },
+  {
+    "word": "Usurp",
+    "definition": "To take a position of power or importance illegally or by force.",
+    "emoji": "👑"
+  },
+  {
+    "word": "Vacuous",
+    "definition": "Having or showing a lack of thought or intelligence; mindless.",
+    "emoji": "🫥"
+  },
+  {
+    "word": "Vellichor",
+    "definition": "The strange wistfulness of used bookshops. A recent coinage from The Dictionary of Obscure Sorrows.",
+    "emoji": "📚"
+  },
+  {
+    "word": "Veracity",
+    "definition": "Conformity to facts; accuracy and truthfulness.",
+    "emoji": "✅"
+  },
+  {
+    "word": "Verisimilitude",
+    "definition": "The appearance of being true or real.",
+    "emoji": "🎞️"
+  },
+  {
+    "word": "Vertiginous",
+    "definition": "Extremely high or steep; also causing or relating to vertigo.",
+    "emoji": "🏔️"
+  },
+  {
+    "word": "Vestige",
+    "definition": "A trace of something that is disappearing or no longer exists.",
+    "emoji": "🏚️"
+  },
+  {
+    "word": "Vituperative",
+    "definition": "Bitter and abusive in language.",
+    "emoji": "🗯️"
+  },
+  {
+    "word": "Vivacious",
+    "definition": "Attractively lively and animated.",
+    "emoji": "💃"
+  },
+  {
+    "word": "Voracious",
+    "definition": "Wanting or devouring great quantities of food; figuratively, very eager, as in a voracious reader.",
+    "emoji": "🦈"
+  },
+  {
+    "word": "Wanderlust",
+    "definition": "A strong desire to travel and explore the world.",
+    "emoji": "🧳"
+  },
+  {
+    "word": "Welkin",
+    "definition": "The sky or heaven, as in 'make the welkin ring'.",
+    "emoji": "🌤️"
+  },
+  {
+    "word": "Whimsical",
+    "definition": "Playfully quaint or fanciful, especially in an appealing and amusing way.",
+    "emoji": "🎈"
+  },
+  {
+    "word": "Winsome",
+    "definition": "Attractive or appealing in a fresh, innocent way.",
+    "emoji": "🌼"
+  },
+  {
+    "word": "Woebegone",
+    "definition": "Sad or miserable in appearance.",
+    "emoji": "😞"
+  },
+  {
+    "word": "Zealot",
+    "definition": "A person who is fanatical and uncompromising in pursuit of their religious, political or other ideals.",
+    "emoji": "📯"
+  },
+  {
+    "word": "Zenith",
+    "definition": "The time at which something is most powerful or successful; in astronomy, the point directly overhead.",
+    "emoji": "⬆️"
+  },
+  {
+    "word": "Zephyr",
+    "definition": "A soft, gentle breeze. From Zephyrus, the Greek god of the west wind.",
+    "emoji": "🍃"
   }
 ]
